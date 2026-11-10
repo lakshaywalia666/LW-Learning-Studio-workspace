@@ -1,0 +1,29 @@
+node_modules/
+build/
+work/
+*.log
+__pycache__/
+*.pyc
+
+# Local credentials, signing material, and app data
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+/outputs/Cyberpath/android/signing/
+/user-data/
+LW-full-backup-*.json
+studio-workspace.json
+
+# Build artifacts and local QA scratch notes
+*.apk
+*.apk.*
+*.aab
+*.idsig
+*.class
+/docs/OFFLINE-DEMO-WORK.md
+/docs/OFFLINE-FINISH-WORK.md
